@@ -1,0 +1,11 @@
+FROM alpine:latest
+
+WORKDIR /app
+
+ENV APP_ENV=production
+
+COPY app.sh .
+
+RUN /bin/sh -c "echo build complete"
+
+CMD ["/bin/sh", "/app/app.sh"]
